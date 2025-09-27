@@ -1,0 +1,208 @@
+ 
+  .navbar-nav .nav-item .nav-link{
+    color: rgb(255, 255, 255);
+}
+
+
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 20px;
+    background-color: transparent; 
+    color: white;
+    transition: all 0.3s ease;
+    z-index: 999;
+  }
+  
+ 
+  #navbar.scrolled {
+    background-color: white;
+    color: black;            
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  #navbar .nav-link {
+    color: inherit; 
+  }
+
+#navbar .navbar-brand,
+#navbar .nav-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+
+#navbar.scrolled .navbar-brand,
+#navbar.scrolled .nav-link {
+  color: black !important;
+}
+
+
+.sec1{
+    background:linear-gradient(rgba(0, 0, 0, 0.511)), url(../img/bg.jpg);
+   background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.sec1 div .fw{
+    font-family: Montserrat, sans-serif;
+    font-weight: 141;
+}
+
+.icon span{
+    background-color: rgb(35, 34, 34);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    padding: 5px;
+    
+  
+    
+    
+}
+
+
+
+.hero {
+    width: 80%;
+    margin-left: 15%;
+}
+.hero img {
+    width: 100%;
+}
+.hero img::after{
+    content: "";
+    width: 44px;
+    height: 444px;
+    background-color: rgb(37, 62, 62);
+    left: 0;
+    bottom: 0;
+    position: absolute;
+
+}
+.but-do {
+    background-color: black;
+    color: white;
+    transition: all 1s;
+}
+.but-do:hover{
+    background-color: white;
+    color: #000000;
+        border: solid 3px rgb(0, 0, 0);
+  
+   
+}
+.but-con {
+    background-color: rgb(255, 255, 255);
+    border: solid 3px rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    transition: all 1s;
+}
+.but-con:hover{
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+     
+  
+   
+}
+
+.sec-serv{
+    background-color: #f7f7f7;
+}
+.icon-serv{
+    background-color:#f4f4f4;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    transition: all 1s;
+}
+.carrd:hover .icon-serv{
+    background-color:#000000;
+    color: white;
+}
+.card{
+    width: 90%;
+}
+.card img{
+    width: 100%;
+}
+.carrd h5 ,p{
+
+    padding:5px;
+    
+  
+}
+.card:hover .capiton{
+    opacity: 0.7;
+}
+
+.capiton{
+    border: solid 5px #d7d5d67e;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.bg-icon{
+    width: 30px;
+    height: 30px;
+    background-color: #000000;
+    margin: 5px;
+    color: rgb(255, 255, 255);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    border-radius: 50%;
+    transition: all 1s;
+}
+.bg-icon:hover{
+    background-color: #ffffff;
+
+    color: rgb(0, 0, 0);
+}
+
+.sec-work{
+    background-color: #f7f7f7;
+}
+.carousel-caption{
+    position: relative;
+   left: 0;
+   margin: auto;
+}
+.caption-tem{
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.644);
+    color: white;
+    bottom: 25%;
+    top: 20px;
+    left: 10px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    right: 10px;
+    opacity: 0;
+    transition: all 1s;
+}
+.card:hover .caption-tem{
+    opacity: 1;
+    transform: rotatey(180deg);
+}
+.caption-tem span{
+    background-color: #000000;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec-team{
+    background-color: #f7f7f7;
+}
